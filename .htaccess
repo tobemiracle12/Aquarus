@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# Map /auth to auth.html
+
+RewriteRule ^auth$ auth.html [L]
+
+# Map /about to about.html
+
+RewriteRule ^about$ about.html [L]
+
+# Map /contact to contact.html
+
+RewriteRule ^contact$ contact.html [L]
+
+# Fallback to index.html for client-side routing
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.\*)$ index.html [L]

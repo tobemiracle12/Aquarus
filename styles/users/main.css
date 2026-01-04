@@ -1,0 +1,39 @@
+.card_body {
+  @apply bg-[var(--white)] py-5  md:px-5 px-[10px] md:rounded-xl rounded-none;
+}
+
+.custom_btn {
+  @apply last:ml-0 last:sm:ml-auto mb-2 rounded-[5px] py-[5px] px-4 flex items-center border border-transparent text-[var(--pWhite)] bg-[var(--custom-color)] mr-3 relative cursor-pointer last:mr-0;
+}
+
+.custom_btn.active {
+  @apply bg-secondary;
+}
+
+.custom_btn.disabled {
+  @apply bg-slate-500;
+}
+
+.custom_btn.neutral {
+  @apply ml-0;
+}
+
+.custom_btn.line {
+  @apply text-[var(--custom-color)] border-[var(--custom-color)] bg-transparent;
+}
+
+.custom_btn.success {
+  @apply text-[var(--pWhite)] border-green-600 bg-green-600;
+}
+
+.intro_title {
+  @apply sm:text-4xl text-2xl text-[var(--custom-color)] font-semibold mb-8;
+}
+
+.sm_title {
+  @apply text-2xl text-[var(--text-title-color)]  mb-2;
+}
+
+.welcome_slide {
+  @apply flex flex-col items-center text-center;
+}

@@ -1,0 +1,229 @@
+th,
+td {
+  @apply text-start;
+}
+
+td,
+th {
+  @apply py-3 px-2;
+}
+
+thead {
+  @apply bg-[var(--secondary)] text-[var(--primary-text)];
+}
+
+tr {
+  @apply border-b border-[var(--border)];
+}
+
+.bi-caret-down-fill {
+  @apply transition-all duration-300;
+}
+
+.bi-caret-down-fill.active {
+  @apply rotate-180;
+}
+
+.card_stat {
+  @apply bg-[var(--primary)] rounded-[10px] py-3 px-3 border border-[var(--border)];
+}
+
+.check {
+  @apply text-[10px] text-black;
+}
+.check_box {
+  @apply w-[15px]  h-[15px] flex items-center justify-center cursor-pointer rounded-[3px] border border-[var(--customColor)];
+}
+
+.check_box.active {
+  @apply bg-[var(--customColor)];
+}
+
+.cover_pix {
+  @apply object-cover absolute translate-y-[-50%] translate-x-[-50%] top-[50%] left-[50%];
+}
+
+.cover_pix_wrap {
+  @apply relative overflow-hidden;
+}
+
+.custom_btn {
+  @apply flex mb-1 sm:mb-0 text-center items-center border border-transparent text-white bg-[var(--customColor)]  rounded-[5px] cursor-pointer px-3 py-1;
+}
+
+.custom_btn.active {
+  @apply bg-secondary text-white;
+}
+
+.custom_btn.line {
+  @apply border border-[var(--customColor)] text-[var(--customColor)] bg-transparent;
+}
+
+.custom_table {
+  @apply w-full min-w-[800px];
+}
+
+.custom_table.wide {
+  @apply min-w-[900px];
+}
+
+.custom_table.sm {
+  @apply w-full min-w-[400px];
+}
+
+.drop_list {
+  @apply z-20 border min-w-[230px] border-[var(--border)] bg-[var(--secondary)] absolute top-16 left-0 w-full overflow-hidden rounded-[5px];
+}
+
+.drop_list.max {
+  @apply overflow-auto;
+}
+
+.drop_list_item {
+  @apply cursor-pointer p-2 border-b border-[var(--border)];
+}
+
+.form_input {
+  @apply flex bg-[var(--secondary)] rounded-[5px] py-2 px-3 outline-none border-none;
+}
+
+.file_input {
+  @apply opacity-0 absolute z-[-1];
+}
+
+.grid-lay {
+  @apply grid gap-4 mb-5;
+}
+
+.grid-2 {
+  @apply sm:grid-cols-2;
+}
+
+.grid-3 {
+  @apply md:grid-cols-3 sm:grid-cols-2;
+}
+
+.inner_nav {
+  @apply w-[250px] h-[100vh] bg-[var(--primary)] border-r border-[var(--border)] overflow-y-auto;
+}
+
+.inner_nav_items {
+  @apply p-3 flex border-b border-[var(--border)] last:border-b-0;
+}
+
+.layout_body {
+  @apply w-full xl:px-5 px-3 pt-5;
+}
+
+.layout_sib {
+  @apply flex-1 lg:pr-5 md:w-auto w-full;
+}
+
+.layout_wrap {
+  @apply flex overflow-hidden w-full flex-wrap xl:flex-nowrap;
+}
+
+.loading {
+  @apply text-lg mr-3 animate-spin;
+}
+
+.more_close {
+  @apply absolute bg-[var(--customColor)] text-black text-sm flex items-center justify-center w-5 h-5 rounded-full cursor-pointer right-[-5px] top-[-5px];
+}
+
+.nav_drop {
+  @apply h-[53px] overflow-hidden transition-all;
+}
+
+.nav_drop.di {
+  @apply h-[150px];
+}
+
+.nav_drop.tri {
+  @apply h-[200px];
+}
+
+.nav_drop.quad {
+  @apply h-[250px];
+}
+.nav_drop.pent {
+  @apply h-[298px];
+}
+
+.nav_items {
+  @apply py-3 cursor-pointer hover:text-[var(--customColor)] flex text-lg border-b border-[var(--border)] text-[var(--secondary_text)];
+}
+
+.nav_items.active {
+  @apply text-[var(--customColor)];
+}
+
+.overlay {
+  @apply h-full w-full fixed z-30 top-0 left-0 flex justify-center pt-6 items-start px-3;
+}
+
+.page_title {
+  @apply text-[var(--primary-text)] text-xl;
+}
+
+.response {
+  @apply max-w-[500px] px-2 w-full flex flex-col items-center border border-[var(--border)] text-lg;
+}
+
+.round_social_link {
+  @apply border border-[var(--front-border)] transition-all flex justify-center items-center w-8 h-8 rounded-full hover:bg-[var(--customColor)];
+}
+
+.stat_card {
+  @apply mb-5 bg-[var(--primary)] overflow-y-auto overflow-x-hidden rounded-[10px] px-3 py-5;
+}
+
+.table_options {
+  @apply absolute bg-[var(--secondary)] border z-10 border-[var(--border)] top-0 left-0 rounded-[5px] min-w-[150px];
+}
+
+.table_options_items {
+  @apply p-2 cursor-pointer last:border-b-0 border-b border-[var(--border)] block;
+}
+
+.table_action {
+  @apply flex flex-wrap mb-4;
+}
+
+.table_nav {
+  @apply flex mb-4 border-b border-b-[var(--border-color)] flex-wrap;
+}
+
+.table_nav_items {
+  @apply w-7 h-7 mx-1 flex justify-center items-center rounded-full bg-[var(--secondary)] cursor-pointer;
+}
+.table_nav_items.active {
+  @apply bg-[var(--customColor)] text-black;
+}
+
+.tb_icon {
+  @apply text-xl text-[var(--customColor)] cursor-pointer;
+}
+
+.time_btn {
+  @apply ml-auto rounded-[5px] relative cursor-pointer flex justify-center items-center px-4 h-10 bg-[var(--secondary)];
+}
+
+.time_icon {
+  @apply cursor-pointer  absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%];
+}
+
+.top_circles {
+  @apply flex bg-[var(--customColor)] text-white justify-center items-center rounded-full w-10 h-10 ml-3 cursor-pointer;
+}
+.top_circles.diff {
+  @apply sm:hidden;
+}
+
+.top_header {
+  @apply h-20 border-b border-[var(--border)] flex;
+}
+
+.vertical_nav {
+  @apply z-30 w-full fixed top-0 md:sticky md:left-0 md:w-[250px] h-[100vh] transition-all;
+}

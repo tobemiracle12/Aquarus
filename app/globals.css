@@ -1,0 +1,181 @@
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #fff;
+  --primary-text: #273142;
+  --secondary: #e5e8ec;
+  --info: #f3f5fc;
+  --text_primary: #252525;
+  --secondary-text: #545454;
+  --success: #22c55e;
+  --royal: #8252e9;
+  --blood: #e30a0a;
+  --custom: #71da80;
+  --border: #cecece;
+  --front-border: #cecece;
+  --front-primary-dark: #252525;
+  --front-secondary-dark: #333333;
+  --front-light-text: #e5e8ec;
+  --front-dark-text: #303030;
+  --front-gray-text: #666;
+
+   --backgroundColor: #FFFFFF;
+  --secondaryBackgroundColor: #F5F5F5;
+ --primaryTextColor: #181818;
+ --secondaryTextColor: #0C243C;
+  --customColor: #46A1A7;
+  /* --secondaryCustomColor: #0c0c0c; */
+  --customRedColor:#F35329;
+}
+
+
+.dark {
+  --success: #22c55e;
+  --royal: #8252e9;
+  --blood: #e30a0a;
+  --primary: #0b344f;
+  --primary-text: #fff;
+  --secondary-text: #c7c7c7;
+  --secondary: #1b2431;
+  --info: #323d4e;
+  --white-gray: #000000;
+  --custom: #71da80;
+  --border: #323d4e;
+}
+
+@layer utilities {
+}
+
+.white_input input:-webkit-autofill,
+.white_input input:-webkit-autofill:hover,
+.white_input input:-webkit-autofill:focus,
+.white_input input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #fff inset !important;
+  -webkit-text-fill-color: var(--secondary_text);
+}
+
+.dark_input input:-webkit-autofill,
+.dark_input input:-webkit-autofill:hover,
+.dark_input input:-webkit-autofill:focus,
+.dark_input input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #0b344f inset !important;
+  -webkit-text-fill-color: #fff;
+}
+.contact input:-webkit-autofill,
+.contact input:-webkit-autofill:hover,
+.contact input:-webkit-autofill:focus,
+.contact input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #fff inset !important;
+  -webkit-text-fill-color: #0b344f;
+}
+
+#yt-widget.yt-state_right .yt-listbox {
+    right: initial; /* or unset */
+    left: 0;
+    width: 300px;
+    overflow: auto;
+}
+
+
+@layer base {
+}
+/* Apply the background and foreground color */
+body {
+  background: var(--background);
+  color: var(--primaryTextColor);
+  font-family: Arial, Helvetica, sans-serif;
+  /* transition: background 0.3s, color 0.3s; */
+}
+
+
+/* --------------DASHBOARD STYLES-------------- */
+.dashboardHeaderCircles {
+  @apply w-10 h-10 bg-[var(--cardBackground)] rounded-full flex justify-center items-center mr-3 last:mr-0 cursor-pointer
+}
+/* --------------DASHBOARD STYLES-------------- */
+
+.contactInput {
+  @apply flex flex-col mb-4 w-full text-[var(primaryTextColor)] font-semibold
+}
+.custom-container {
+  @apply max-w-[1300px] w-full px-2 sm:px-3;
+}
+
+.customContainer {
+  @apply max-w-[1300px] w-full px-2 sm:px-3;
+}
+
+.customHomeInput{
+  @apply mt-1 w-full rounded-md border border-gray-300 pr-2 py-2 focus:border-[var(--customTextColor)] focus:outline-none focus:ring-1 focus:ring-[var(--customTextColor)]
+}
+
+.homeButton{
+  @apply w-full text-center cursor-pointer py-2 text-white bg-[var(--customColor)]
+}
+
+.homeInputLabel{
+  @apply block text-sm font-medium text-[var(--secondary-text-color)]
+}
+
+.navLinks{
+  @apply py-3 px-5 block lg:text-[15px] hover:text-[var(--customColor)]
+}
+.navLinks.btn{
+  @apply  hover:text-white
+}
+
+.footerPill{
+  @apply mb-1 mr-1 cursor-pointer hover:bg-transparent transition duration-300 bg-[var(--customLightColor)] py-1 px-2 rounded-[5px]
+}
+
+.propertyPill{
+  @apply flex items-center text-white bg-green-600 hover:bg-green-600/50 cursor-pointer rounded-[5px] py-[2px] px-1
+}
+
+.selectList{
+  @apply border border-gray-300 p-2 rounded outline-0 py-3 px-2 cursor-pointer
+}
+
+.selectOption{
+  @apply border-b border-b-gray-300
+}
+
+.testimony .swiper-horizontal > .swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal {
+    top: 250px;
+}
+
+.testimony .swiper-backface-hidden .swiper-slide {
+    padding-bottom: 50px;
+}
+
+  .swiper-pagination-bullet {
+          background-color: #FFFFFF;
+          width: 10px;
+          height: 10px;
+          border-radius: 9999px;
+          opacity: 1;
+          transition: all 0.3s ease;
+        }
+
+
+        .swiper-pagination-bullet-active {
+          background-color: #FE964D; /* Tailwind orange */
+          width: 16px;
+          height: 16px;
+          box-shadow:#FFFFFF; /* subtle glow */
+        }
+
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+    top: 550px;
+}
+
+.nextjs-toast {
+    display: none !important;
+    opacity: 0 !important;
+}
